@@ -2,7 +2,7 @@ import "./css/style.css"
 import SearchIcon from "./search.svg"
 import MovieCard from "./MovieCard"
 import { useState,useEffect } from "react"
-const url = "http://www.omdbapi.com/?apikey=84608b62"
+const url = "https://www.omdbapi.com/?apikey=84608b62"
 export default function App(){
     const[movies,setMovies]=useState([])
     const[searchTerm,setSearchTerm]=useState("")
